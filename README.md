@@ -14,7 +14,7 @@
 
 I build **AI-native developer tools, agentic systems, and creative engineering products.**
 
-▸ **Creator & Maintainer** · **[VengeanceUI](https://www.vengenceui.com/)** · **1,250+ stars**, **40K+ monthly visitors**, **500K+ monthly views**<br>
+▸ **Creator & Maintainer** · **[VengeanceUI](https://www.vengenceui.com/)** · **1,300+ stars**, **40K+ monthly visitors**, **500K+ monthly views**<br>
 ▸ **Member & Code Owner** · **[Sugar Labs](https://github.com/sugarlabs)** · [Music Blocks](https://github.com/sugarlabs/musicblocks)<br>
 ▸ **Member & Core Contributor** · **[Caracal](https://github.com/Garudex-Labs/caracal)** · AI-agent security infrastructure<br>
 ▸ **Google Summer of Code 2026** · **[Sugar Labs](https://github.com/sugarlabs)** · Sugar Activity on Demand<br>
