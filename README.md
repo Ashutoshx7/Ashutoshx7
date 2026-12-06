@@ -11,11 +11,12 @@
 </td>
 </tr>
 </table>
-Building https://hellyeahpdf.vercel.app/dashboard
 
 I build **AI-native developer tools, agentic systems, and creative engineering products.**
 
+▸ **Engineer** · **[UncensoredAI](https://uncensoredai.com/)** · October 2026 – Present<br>
 ▸ **Creator & Maintainer** · **[VengeanceUI](https://www.vengenceui.com/)** · **1,300+ stars**, **40K+ monthly visitors**, **500K+ monthly views**<br>
+▸ **Creator & Builder** · **[HellYeah](https://hellyeahpdf.vercel.app/dashboard)** · Browser-native creative workspace for PDFs, images, videos, and product launches<br>
 ▸ **Member & Code Owner** · **[Sugar Labs](https://github.com/sugarlabs)** · [Music Blocks](https://github.com/sugarlabs/musicblocks)<br>
 ▸ **Member & Core Contributor** · **[Caracal](https://github.com/Garudex-Labs/caracal)** · AI-agent security infrastructure<br>
 ▸ **Google Summer of Code 2026** · **[Sugar Labs](https://github.com/sugarlabs)** · Sugar Activity on Demand<br>
